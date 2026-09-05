@@ -1,0 +1,8 @@
+<Project>
+    <ItemGroup>
+        <ProjectReference Include="../Vault.Contracts" />
+    </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.11" />
+    </ItemGroup>
+</Project>
