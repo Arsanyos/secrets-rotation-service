@@ -9,6 +9,12 @@ public class Secret : AuditableEntity
     public string EncryptedSecretKey { get; private set; }
     public DateTimeOffset ExpiresAt { get; private set; }
     public string KeyVersion { get; private set; }
-    public void setExpiresAt({ expiresAt = DateTimeOffSet.UtcNow })
-    public void setEncryptedSecretKey({ string encryptedSecretKey });
+    public void setExpiresAt()
+    {
+        ExpiresAt = DateTimeOffSet.UtcNow
+    }
+    public void setEncryptedSecretKey(string encryptedSecretKey)
+    {
+        EncryptedSecretKey = encryptedSecretKey;
+    }
 }
