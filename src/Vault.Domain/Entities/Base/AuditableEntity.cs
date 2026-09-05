@@ -2,15 +2,8 @@ namespace Vault.Domain.Entities.Base;
 
 public abstract class AuditableEntity
 {
-    public DateTimeOffset CreatedAt { get; private set; }
-    public DateTimeOffset UpdatedAt { get; private set; }
+    public required DateTimeOffset CreatedAt { get; private set; }
+    public required DateTimeOffset UpdatedAt { get; private set; }
     public bool IsDeleted { get; private set; } // for the purpose of soft-delete
-    public DateTimeOffset DeletedAt { get; private set; }
-    public void setCreatedAt(System.DateTimeOffset createdAt)
-    {
-        CreatedAt = createdAt;
-    }
-    public void setUpdatedAt(System.DateTimeOffset updatedAt){
-        UpdatedAt = updatedAt;
-    }
+    public required DateTimeOffset DeletedAt { get; private set; }
 }
