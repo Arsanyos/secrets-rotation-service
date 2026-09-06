@@ -7,17 +7,17 @@ public abstract class AuditableEntity
     public bool IsDeleted { get; private set; } // for the purpose of soft-delete
     public DateTimeOffset DeletedAt { get; private set; }
 
-    public setCreatedAt(creationTime)
+    public void setCreatedAt(DateTimeOffset creationTime)
     {
         CreatedAt = creationTime;
     }
-    public setUpdatedAt(updateTime)
+    public void setUpdatedAt(DateTimeOffset updateTime)
     {
-        UpdatedAt = updateTime
+        UpdatedAt = updateTime;
     }
 
-    public setDeletedAt(deletionTime)
+    public void setDeletedAt(DateTimeOffset deletionTime)
     {
-        DeletedAt = deletionTime
+        DeletedAt = deletionTime;
     }
 }
