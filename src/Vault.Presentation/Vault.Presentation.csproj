@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.9" />
+    <ProjectReference Include="..\Vault.Application\Vault.Application.csproj" />
+    <ProjectReference Include="..\Vault.Infrastructure\Vault.Infrastructure.csproj" />
+    <ProjectReference Include="..\Vault.Contracts\Vault.Contracts.csproj" />
+  </ItemGroup>
+
+</Project>
